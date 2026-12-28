@@ -3,15 +3,15 @@
 
   <h1>HUMANITAS Launcher</h1>
 
-  <p><strong>Official cross-platform launcher for HUMANITAS by cobuilding — Minecraft NeoForge 1.21.1</strong></p>
+  <p><strong>Официальный кроссплатформенный лаунчер проекта HUMANITAS by cobuilding — Minecraft NeoForge 1.21.1</strong></p>
 
   <p>
     <a href="https://github.com/snowday480/humanitas-launcher/releases/tag/v1.0.10">
-      <img src="https://img.shields.io/badge/version-v1.0.10-f24a41?style=for-the-badge" alt="Version v1.0.10" />
+      <img src="https://img.shields.io/badge/версия-v1.0.10-f24a41?style=for-the-badge" alt="Версия v1.0.10" />
     </a>
-    <img src="https://img.shields.io/badge/Platforms-Windows%20%C2%B7%20macOS%20%C2%B7%20Linux-1f2937?style=for-the-badge" alt="Windows macOS Linux" />
+    <img src="https://img.shields.io/badge/Платформы-Windows%20%C2%B7%20macOS%20%C2%B7%20Linux-1f2937?style=for-the-badge" alt="Windows macOS Linux" />
     <img src="https://img.shields.io/badge/Minecraft-NeoForge%201.21.1-f97316?style=for-the-badge" alt="Minecraft NeoForge 1.21.1" />
-    <img src="https://img.shields.io/badge/Languages-EN%20%C2%B7%20RU%20%C2%B7%20UK%20%C2%B7%20SK-22c55e?style=for-the-badge" alt="Languages EN RU UK SK" />
+    <img src="https://img.shields.io/badge/Языки-RU%20%C2%B7%20UK%20%C2%B7%20EN%20%C2%B7%20SK-22c55e?style=for-the-badge" alt="Языки RU UK EN SK" />
     <a href="https://discord.cbworlds.online/">
       <img src="https://img.shields.io/badge/Discord-HUMANITAS-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord HUMANITAS" />
     </a>
@@ -20,54 +20,54 @@
 
 ---
 
-## Download v1.0.10
+## Скачать v1.0.10
 
-| Platform | File | Size |
+| Платформа | Файл | Размер |
 |---|---|---|
-| **Windows (10/11 x64)** | [`Humanitas-Launcher-1.0.10-setup.exe`](https://github.com/snowday480/humanitas-launcher/releases/download/v1.0.10/Humanitas-Launcher-1.0.10-setup.exe) | 4.23 MB |
-| **macOS (Apple Silicon & Intel)** | [`Humanitas-Launcher-1.0.10-universal.dmg`](https://github.com/snowday480/humanitas-launcher/releases/download/v1.0.10/Humanitas-Launcher-1.0.10-universal.dmg) | 11.24 MB |
-| **Linux (Universal AppImage)** | [`Humanitas-Launcher-1.0.10-x86_64.AppImage`](https://github.com/snowday480/humanitas-launcher/releases/download/v1.0.10/Humanitas-Launcher-1.0.10-x86_64.AppImage) | 80.75 MB |
-| **Linux (Ubuntu / Debian / Mint)** | [`Humanitas-Launcher-1.0.10-amd64.deb`](https://github.com/snowday480/humanitas-launcher/releases/download/v1.0.10/Humanitas-Launcher-1.0.10-amd64.deb) | 6.11 MB |
+| **Windows (10/11 x64)** | [`Humanitas-Launcher-1.0.10-setup.exe`](https://github.com/snowday480/humanitas-launcher/releases/download/v1.0.10/Humanitas-Launcher-1.0.10-setup.exe) | 4.23 МБ |
+| **macOS (Apple Silicon и Intel)** | [`Humanitas-Launcher-1.0.10-universal.dmg`](https://github.com/snowday480/humanitas-launcher/releases/download/v1.0.10/Humanitas-Launcher-1.0.10-universal.dmg) | 11.24 МБ |
+| **Linux (Универсальный AppImage)** | [`Humanitas-Launcher-1.0.10-x86_64.AppImage`](https://github.com/snowday480/humanitas-launcher/releases/download/v1.0.10/Humanitas-Launcher-1.0.10-x86_64.AppImage) | 80.75 МБ |
+| **Linux (Ubuntu / Debian / Mint)** | [`Humanitas-Launcher-1.0.10-amd64.deb`](https://github.com/snowday480/humanitas-launcher/releases/download/v1.0.10/Humanitas-Launcher-1.0.10-amd64.deb) | 6.11 МБ |
 
-> All releases: [Releases (latest)](https://github.com/snowday480/humanitas-launcher/releases/latest)
-
----
-
-## Screenshots
-
-<p align="center">
-  <img src="assets/home.png" alt="HUMANITAS Launcher Home" width="100%" />
-</p>
-<p align="center">
-  <img src="assets/skins.png" alt="HUMANITAS Launcher Skins" width="100%" />
-</p>
-<p align="center">
-  <img src="assets/friends.png" alt="HUMANITAS Launcher Friends" width="100%" />
-</p>
+> Все релизы: [Releases (последняя версия)](https://github.com/snowday480/humanitas-launcher/releases/latest)
 
 ---
 
-## Installation
+## Скриншоты
+
+<p align="center">
+  <img src="assets/home.png" alt="Главный экран HUMANITAS Launcher" width="100%" />
+</p>
+<p align="center">
+  <img src="assets/skins.png" alt="Выбор скина HUMANITAS Launcher" width="100%" />
+</p>
+<p align="center">
+  <img src="assets/friends.png" alt="Друзья и чат HUMANITAS Launcher" width="100%" />
+</p>
+
+---
+
+## Установка
 
 ### Windows (10 / 11 x64)
-1. Download and run [`Humanitas-Launcher-1.0.10-setup.exe`](https://github.com/snowday480/humanitas-launcher/releases/download/v1.0.10/Humanitas-Launcher-1.0.10-setup.exe).
-   - **SmartScreen:** if Windows shows *"Windows protected your PC"*, click **More info** -> **Run anyway**.
-   - **Windows 11 Smart App Control:** if an unsigned `.exe` is blocked without a *"Run anyway"* option, open **Windows Security -> App & browser control -> Smart App Control settings** and switch it to **Off**.
-2. Sign in with Discord (requires the pass role on [Discord HUMANITAS](https://discord.cbworlds.online/)).
-3. Click **Play** — Java 21, NeoForge 1.21.1, and the modpack install automatically.
+1. Скачайте и запустите [`Humanitas-Launcher-1.0.10-setup.exe`](https://github.com/snowday480/humanitas-launcher/releases/download/v1.0.10/Humanitas-Launcher-1.0.10-setup.exe).
+   - **SmartScreen:** если Windows покажет *«Система Windows защитила ваш компьютер»*, нажмите **Подробнее** -> **Выполнить в любом случае**.
+   - **Интеллектуальное управление приложениями (Windows 11):** если система блокирует неподписанный `.exe` без кнопки «Выполнить в любом случае», откройте **Безопасность Windows -> Управление приложениями и браузером -> Параметры интеллектуального управления приложениями** и переключите в **Выкл.**
+2. Войдите через Discord (нужна роль проходки на сервере [Discord HUMANITAS](https://discord.cbworlds.online/)).
+3. Нажмите **Играть** — Java 21, NeoForge 1.21.1 и актуальная сборка установятся автоматически.
 
-### macOS (Apple Silicon M1-M4 & Intel)
-1. Download and open [`Humanitas-Launcher-1.0.10-universal.dmg`](https://github.com/snowday480/humanitas-launcher/releases/download/v1.0.10/Humanitas-Launcher-1.0.10-universal.dmg).
-2. Drag **Humanitas Launcher** into **Applications**.
-3. Because the app does not yet have a paid Apple Developer signature, clear Gatekeeper quarantine once in **Terminal**:
+### macOS (Apple Silicon M1-M4 и Intel)
+1. Скачайте и откройте [`Humanitas-Launcher-1.0.10-universal.dmg`](https://github.com/snowday480/humanitas-launcher/releases/download/v1.0.10/Humanitas-Launcher-1.0.10-universal.dmg).
+2. Перетащите **Humanitas Launcher** в папку **Программы (Applications)**.
+3. Так как у приложения пока нет платной подписи Apple, выполните один раз в **Терминале**:
    ```bash
    xattr -cr "/Applications/Humanitas Launcher.app"
    ```
-4. Launch **Humanitas Launcher** from **Applications** and sign in with Discord.
-   > **Note for macOS:** do not enable optional **Voxy / Roxy** mods on macOS due to OpenGL limitations.
+4. Запустите **Humanitas Launcher** из «Программ» и войдите через Discord.
+   > **Важно для macOS:** не включайте дополнительные моды **Voxy / Roxy** на macOS из-за ограничений OpenGL.
 
 ### Linux (x64)
-- **AppImage (universal):**
+- **AppImage (универсальный):**
   ```bash
   chmod +x Humanitas-Launcher-1.0.10-x86_64.AppImage
   ./Humanitas-Launcher-1.0.10-x86_64.AppImage
@@ -77,22 +77,9 @@
   sudo apt install ./Humanitas-Launcher-1.0.10-amd64.deb
   ```
 
-<details>
-<summary>Инструкция по установке (Русский)</summary>
-
-- **Windows:** скачайте и запустите `Humanitas-Launcher-1.0.10-setup.exe`. Если сработает SmartScreen — нажмите **Подробнее -> Выполнить в любом случае**. Если на Windows 11 блокирует *«Интеллектуальное управление приложениями»* (Smart App Control) — отключите его в **Безопасность Windows -> Управление приложениями и браузером**.
-- **macOS (M1-M4 и Intel):** откройте `Humanitas-Launcher-1.0.10-universal.dmg`, перетащите **Humanitas Launcher** в **Программы (Applications)** и выполните в Терминале:
-  ```bash
-  xattr -cr "/Applications/Humanitas Launcher.app"
-  ```
-  *(В дополнительных модах на macOS не включайте Voxy/Roxy из-за ограничений OpenGL.)*
-- **Linux:** для AppImage выполните `chmod +x Humanitas-Launcher-1.0.10-x86_64.AppImage && ./Humanitas-Launcher-1.0.10-x86_64.AppImage`, для Ubuntu/Debian/Mint — `sudo apt install ./Humanitas-Launcher-1.0.10-amd64.deb`.
-
-</details>
-
 ---
 
-## Server & Community
+## Сервер и сообщество
 
-- **Server Address:** `cbworlds.online`
+- **Адрес сервера:** `cbworlds.online`
 - **Discord:** [https://discord.cbworlds.online/](https://discord.cbworlds.online/)
