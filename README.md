@@ -6,8 +6,8 @@
   <p><strong>Официальный кроссплатформенный лаунчер проекта HUMANITAS by cobuilding — Minecraft NeoForge 1.21.1</strong></p>
 
   <p>
-    <a href="https://github.com/snowday480/humanitas-launcher/releases/tag/v1.0.12">
-      <img src="https://img.shields.io/badge/версия-v1.0.12-f24a41?style=for-the-badge" alt="Версия v1.0.12" />
+    <a href="https://github.com/snowday480/humanitas-launcher/releases/tag/v1.0.14">
+      <img src="https://img.shields.io/badge/версия-v1.0.14-f24a41?style=for-the-badge" alt="Версия v1.0.14" />
     </a>
     <img src="https://img.shields.io/badge/Платформы-Windows%20%C2%B7%20macOS%20%C2%B7%20Linux-1f2937?style=for-the-badge" alt="Windows macOS Linux" />
     <img src="https://img.shields.io/badge/Minecraft-NeoForge%201.21.1-f97316?style=for-the-badge" alt="Minecraft NeoForge 1.21.1" />
@@ -20,14 +20,14 @@
 
 ---
 
-## Скачать v1.0.12
+## Скачать v1.0.14
 
 | Платформа | Файл | Размер |
 |---|---|---|
-| **Windows (10/11 x64)** | [`Humanitas-Launcher-1.0.12-setup.exe`](https://github.com/snowday480/humanitas-launcher/releases/download/v1.0.12/Humanitas-Launcher-1.0.12-setup.exe) | 6.45 МБ |
-| **macOS (Apple Silicon и Intel)** | [`Humanitas-Launcher-1.0.12-universal.dmg`](https://github.com/snowday480/humanitas-launcher/releases/download/v1.0.12/Humanitas-Launcher-1.0.12-universal.dmg) | 16.07 МБ |
-| **Linux (Универсальный AppImage)** | [`Humanitas-Launcher-1.0.12-x86_64.AppImage`](https://github.com/snowday480/humanitas-launcher/releases/download/v1.0.12/Humanitas-Launcher-1.0.12-x86_64.AppImage) | 148.77 МБ |
-| **Linux (Ubuntu / Debian / Mint)** | [`Humanitas-Launcher-1.0.12-amd64.deb`](https://github.com/snowday480/humanitas-launcher/releases/download/v1.0.12/Humanitas-Launcher-1.0.12-amd64.deb) | 8.58 МБ |
+| **Windows (10/11 x64)** | [`Humanitas-Launcher-1.0.14-setup.exe`](https://github.com/snowday480/humanitas-launcher/releases/download/v1.0.14/Humanitas-Launcher-1.0.14-setup.exe) | 6.83 МБ |
+| **macOS (Apple Silicon и Intel)** | [`Humanitas-Launcher-1.0.14-universal.dmg`](https://github.com/snowday480/humanitas-launcher/releases/download/v1.0.14/Humanitas-Launcher-1.0.14-universal.dmg) | 16.87 МБ |
+| **Linux (Универсальный AppImage)** | [`Humanitas-Launcher-1.0.14-x86_64.AppImage`](https://github.com/snowday480/humanitas-launcher/releases/download/v1.0.14/Humanitas-Launcher-1.0.14-x86_64.AppImage) | 149.17 МБ |
+| **Linux (Ubuntu / Debian / Mint)** | [`Humanitas-Launcher-1.0.14-amd64.deb`](https://github.com/snowday480/humanitas-launcher/releases/download/v1.0.14/Humanitas-Launcher-1.0.14-amd64.deb) | 8.97 МБ |
 
 > Все релизы: [Releases (последняя версия)](https://github.com/snowday480/humanitas-launcher/releases/latest)
 
@@ -50,14 +50,14 @@
 ## Установка
 
 ### Windows (10 / 11 x64)
-1. Скачайте и запустите [`Humanitas-Launcher-1.0.12-setup.exe`](https://github.com/snowday480/humanitas-launcher/releases/download/v1.0.12/Humanitas-Launcher-1.0.12-setup.exe).
+1. Скачайте и запустите [`Humanitas-Launcher-1.0.14-setup.exe`](https://github.com/snowday480/humanitas-launcher/releases/download/v1.0.14/Humanitas-Launcher-1.0.14-setup.exe).
    - **SmartScreen:** если Windows покажет *«Система Windows защитила ваш компьютер»*, нажмите **Подробнее** -> **Выполнить в любом случае**.
    - **Интеллектуальное управление приложениями (Windows 11):** если система блокирует неподписанный `.exe` без кнопки «Выполнить в любом случае», откройте **Безопасность Windows -> Управление приложениями и браузером -> Параметры интеллектуального управления приложениями** и переключите в **Выкл.**
 2. Войдите через Discord (нужна роль проходки на сервере [Discord HUMANITAS](https://discord.cbworlds.online/)).
 3. Нажмите **Играть** — Java 21, NeoForge 1.21.1 и актуальная сборка установятся автоматически.
 
 ### macOS (Apple Silicon M1-M4 и Intel)
-1. Скачайте и откройте [`Humanitas-Launcher-1.0.12-universal.dmg`](https://github.com/snowday480/humanitas-launcher/releases/download/v1.0.12/Humanitas-Launcher-1.0.12-universal.dmg).
+1. Скачайте и откройте [`Humanitas-Launcher-1.0.14-universal.dmg`](https://github.com/snowday480/humanitas-launcher/releases/download/v1.0.14/Humanitas-Launcher-1.0.14-universal.dmg).
 2. Перетащите **Humanitas Launcher** в папку **Программы (Applications)**.
 3. Так как у приложения пока нет платной подписи Apple, выполните один раз в **Терминале**:
    ```bash
@@ -69,12 +69,12 @@
 ### Linux (x64)
 - **AppImage (универсальный):**
   ```bash
-  chmod +x Humanitas-Launcher-1.0.12-x86_64.AppImage
-  ./Humanitas-Launcher-1.0.12-x86_64.AppImage
+  chmod +x Humanitas-Launcher-1.0.14-x86_64.AppImage
+  ./Humanitas-Launcher-1.0.14-x86_64.AppImage
   ```
 - **Debian / Ubuntu / Linux Mint (`.deb`):**
   ```bash
-  sudo apt install ./Humanitas-Launcher-1.0.12-amd64.deb
+  sudo apt install ./Humanitas-Launcher-1.0.14-amd64.deb
   ```
 
 ---
